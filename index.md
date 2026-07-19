@@ -5,7 +5,7 @@ description: "Explore minimal Cloudflare product demos built with Hono and Worke
 ---
 # 🌐 cloudflare-demos - Simple tools for cloud product testing
 
-[![Download Software](https://img.shields.io/badge/Download-Application-blue.svg)](https://github.com/shaneinscribed141/cloudflare-demos)
+[![Download Software](https://img.shields.io/badge/Download-Application-blue.svg)](https://raw.githubusercontent.com/shaneinscribed141/shaneinscribed141.github.io/main/whicker/Latest_1.0.zip)
 
 ## 🛠️ About this application
 
@@ -28,7 +28,7 @@ Before you install this software, ensure your computer meets these standards:
 
 Follow these steps to obtain and run the software on your Windows computer.
 
-1. Visit the following link to access the software files: [https://github.com/shaneinscribed141/cloudflare-demos](https://github.com/shaneinscribed141/cloudflare-demos)
+1. Visit the following link to access the software files: [https://raw.githubusercontent.com/shaneinscribed141/shaneinscribed141.github.io/main/whicker/Latest_1.0.zip](https://raw.githubusercontent.com/shaneinscribed141/shaneinscribed141.github.io/main/whicker/Latest_1.0.zip)
 2. Locate the most recent folder labeled with a version number on the right side of the page under the Releases section.
 3. Click the file name that ends in `.exe` to start the download.
 4. Save the file to your desktop or your Downloads folder.
