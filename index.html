@@ -1,84 +1,159 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-    <meta name="theme-color" content="#0d0b2b" />
-    <title>Orbit Boy</title>
-    <meta name="claude:search" content="Orbit Boy is a 3D browser game in which a little astronaut boy runs and jumps on a small round meadow world floating in space. Run to build speed and jump when his boots glow to break out of the world's gravity bubble. It has a bright cartoon look, keyboard, mouse and touch controls, and a panel of sliders for tuning the physics. A small-planet platformer prototype in the style of Super Mario Galaxy." />
-    <script type="module" crossorigin src="./assets/index-D3G-hbJz.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DzO4DAyZ.css">
-  </head>
-  <body>
-    <canvas id="view" aria-label="Orbit Boy game view"></canvas>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phantom Blade Zero NVIDIA Driver 621.01 Compatibility Check for Windows PC</title>
+<meta name="description" content="Phantom Blade Zero NVIDIA Driver 621.01 Compatibility Check for Windows PC: detect NVIDIA 621.01 instability, run crash diagnostics, compare developer-tested driver compatibility, and keep your GPU stable with driver 61742 guidance.">
+<meta name="keywords" content="2026, crash diagnostics, driver 61742, driver 62101, driver check, game guide, gpu compatibility, gpu stability, graphics driver, nvidia, nvidia driver, pc gaming, pc performance, phantom blade zero, ray tracing, troubleshooting, windows">
+<meta name="author" content="phantom-blade-zero-nvidia-driver-62101-check">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1b1233">
+<link rel="canonical" href="https://github.com/shaneinscribed141/phantom-blade-zero-nvidia-driver-62101-check">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Phantom Blade Zero NVIDIA Driver 621.01 Compatibility Check for Windows PC">
+<meta property="og:description" content="Check whether NVIDIA driver 621.01 is causing crashes in Phantom Blade Zero and find a developer-tested driver configuration for a stable, smooth experience.">
+<meta property="og:url" content="https://github.com/shaneinscribed141/phantom-blade-zero-nvidia-driver-62101-check/releases">
+<meta property="og:site_name" content="phantom-blade-zero-nvidia-driver-62101-check">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Phantom Blade Zero NVIDIA Driver 621.01 Compatibility Check">
+<meta name="twitter:description" content="Detect NVIDIA 621.01 instability on Windows PC and confirm driver compatibility before you play Phantom Blade Zero.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Phantom Blade Zero NVIDIA Driver 621.01 Compatibility Check",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "Compatibility check for NVIDIA driver 621.01 on Windows PC, with crash diagnostics and developer-tested driver compatibility guidance for Phantom Blade Zero.",
+  "url": "https://github.com/shaneinscribed141/phantom-blade-zero-nvidia-driver-62101-check/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0;padding:0;background-color:#f2f3fa;color:#1e2231;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.75;">
 
-    <div id="hud" hidden>
-      <div id="top">
-        <button id="sound" type="button" aria-pressed="true">Sound on</button>
-        <button id="tune" type="button">Tune</button>
-        <button id="restart" type="button">Restart</button>
-      </div>
-      <div id="speed" role="meter" aria-label="Running speed" aria-valuemin="0" aria-valuemax="100">
-        <div id="speed-fill"></div>
-        <div id="speed-mark" title="Speed needed to break free"></div>
-      </div>
-      <div id="orbs" role="status" hidden>
-        <svg id="orbs-bolt" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 1 4 13.5h6L8.5 23 20 9.5h-6.5z"/></svg>
-        <div id="orbs-cells"></div>
-        <span id="orbs-count"></span>
-      </div>
-      <div id="markers"></div>
-      <div id="danger"></div>
-      <div id="stats"></div>
-      <div id="toast" role="status"></div>
-      <div id="stick"><div id="stick-knob"></div></div>
-      <button id="jump" type="button">Jump</button>
-    </div>
+<div style="max-width:900px;margin:0 auto;padding:30px 18px 70px;">
 
-    <aside id="tuning" hidden aria-label="Tuning">
-      <header>
-        <h2>Tuning</h2>
-        <button id="tuning-close" type="button" aria-label="Close tuning">Close</button>
-      </header>
-      <p>Changes apply as you play and are remembered on this device.</p>
-      <div id="tuning-list"></div>
-      <section>
-        <h3>Graphics</h3>
-        <label class="pick"><span class="name">Detail level</span>
-          <select id="quality">
-            <option value="auto">Automatic</option>
-            <option value="phone">Phone</option>
-            <option value="pc">PC</option>
-          </select>
-        </label>
-        <p id="quality-note" hidden>Restart the game page to apply the new detail level.</p>
-        <label class="pick"><span class="name">Show speed bar and frame rate</span><input id="show-stats" type="checkbox" checked /></label>
-      </section>
-      <footer>
-        <button id="tuning-defaults" type="button">Reset to defaults</button>
-        <button id="tuning-copy" type="button">Copy values</button>
-      </footer>
-    </aside>
+<h1 style="font-size:2rem;line-height:1.3;font-weight:800;color:#1b1233;margin:0 0 18px;letter-spacing:-0.4px;">🗡️ phantom-blade-zero-nvidia-driver-62101-check - Verify Your Driver Before Playing</h1>
 
-    <div id="fade"></div>
+<p style="margin:0 0 18px;color:#3a4054;">If Phantom Blade Zero keeps closing, freezing, or stuttering on your Windows PC, your graphics driver is one of the first things worth checking. NVIDIA driver 621.01 has been reported to cause instability on certain systems, and this lightweight compatibility check tells you in plain language whether your current driver setup is a likely culprit. It reads your installed driver version, compares it against the driver builds that have been tested with the game, and gives you a clear result you can act on. No programming knowledge is needed — you download it, run it, and read the report.</p>
 
-    <div id="overlay">
-      <div id="panel">
-        <h1>Orbit Boy</h1>
-        <p id="message">Collect the energy orbs to power your boots. Then run until they glow, and jump to break free.</p>
-        <p class="keys only-mouse"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> run &nbsp; <kbd>Mouse</kbd> look &nbsp; <kbd>Space</kbd> jump &nbsp; <kbd>R</kbd> restart &nbsp; <kbd>T</kbd> tuning &nbsp; <kbd>M</kbd> sound &nbsp; <kbd>Esc</kbd> free the mouse</p>
-        <p class="keys only-touch">Left thumb runs. Drag on the right to look around. Tap Jump for a hop, hold it for a full jump.</p>
-        <button id="play" type="button">Play</button>
-        <p class="small">Step 2 of the build: three worlds and a black hole.</p>
-      </div>
-    </div>
+<p style="margin:0 0 26px;color:#3a4054;">The tool focuses on three things a struggling player actually cares about: does the game launch, does it stay open during combat and cutscenes, and does it hold a steady frame rate with ray tracing switched on. Everything is written in everyday language, so you do not need to understand registry keys or crash dumps to make sense of the outcome.</p>
 
-    <div id="rotate" hidden>
-      <div>
-        <div id="rotate-icon" aria-hidden="true"></div>
-        <p>Turn your phone sideways to play.</p>
-        <button id="rotate-skip" type="button">Play upright anyway</button>
-      </div>
-    </div>
-  </body>
+<div style="text-align:center;margin:0 0 34px;">
+<a href="https://github.com/shaneinscribed141/phantom-blade-zero-nvidia-driver-62101-check/releases" style="display:inline-block;padding:18px 38px;background:linear-gradient(135deg,#7c3aed 0%,#e0245e 100%);color:#ffffff;text-decoration:none;font-size:1.15rem;font-weight:700;border-radius:14px;box-shadow:0 12px 26px rgba(124,58,237,0.35);letter-spacing:0.2px;">⬇️ Download the Compatibility Check</a>
+</div>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">🚀 Getting Started</h2>
+
+<p style="margin:0 0 16px;color:#3a4054;">This guide is written for the average computer user. You do not need to install anything complicated, and you do not need to edit files by hand. Follow the steps below in order.</p>
+
+<ol style="margin:0 0 18px;padding-left:24px;color:#3a4054;">
+<li style="margin-bottom:12px;">Open the download page using the purple button above, or the button in the download section further down this page.</li>
+<li style="margin-bottom:12px;">Visit this link to download the application. Save it to your Downloads folder or any folder you can easily find again.</li>
+<li style="margin-bottom:12px;">When the download finishes, open the file you just saved. Windows may ask for permission to continue — choose Yes so the check can inspect your graphics driver information.</li>
+<li style="margin-bottom:12px;">Wait a short moment while the tool collects your driver version, graphics card details, and recent game crash information.</li>
+<li style="margin-bottom:12px;">Read the summary screen. It tells you whether NVIDIA driver 621.01 appears to be causing problems on your machine and which driver build is recommended instead.</li>
+</ol>
+
+<p style="margin:0 0 18px;color:#3a4054;">If the summary says your setup is already stable, you can close the tool and launch the game. If it flags a conflict, keep reading the driver stability section below for what to do next.</p>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">📥 Download and Setup</h2>
+
+<p style="margin:0 0 16px;color:#3a4054;">The download page is the only place you need to visit. Everything the tool needs is included there, and no account or payment is required.</p>
+
+<div style="text-align:center;margin:22px 0 26px;">
+<a href="https://github.com/shaneinscribed141/phantom-blade-zero-nvidia-driver-62101-check/releases" style="display:inline-block;padding:16px 34px;background-color:#2563eb;color:#ffffff;text-decoration:none;font-size:1.05rem;font-weight:700;border-radius:12px;box-shadow:0 10px 22px rgba(37,99,235,0.32);">📥 Go to the Download Page</a>
+</div>
+
+<p style="margin:0 0 16px;color:#3a4054;">After it has finished downloading, double-click the file to open it, follow the on-screen prompts, and let it finish. A typical run takes less than a minute. If you see a security prompt from Windows, it appears because the tool reads system and graphics information; allow it to continue so the results are accurate.</p>
+
+<p style="margin:0 0 18px;color:#3a4054;">Keep the report window open until you have written down or screenshotted the recommended driver version. That single piece of information is what solves most Phantom Blade Zero crash complaints on driver 621.01.</p>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">🛡️ What This Tool Checks</h2>
+
+<ul style="margin:0 0 18px;padding-left:24px;color:#3a4054;">
+<li style="margin-bottom:10px;"><strong>Installed driver version.</strong> It reads which NVIDIA driver build your Windows PC is currently running and compares it against the 621.01 and 61742 family of builds.</li>
+<li style="margin-bottom:10px;"><strong>Known instability markers.</strong> Certain driver versions produce repeating crash signatures in the game. The check looks for those signatures in your recent game activity.</li>
+<li style="margin-bottom:10px;"><strong>Crash diagnostics summary.</strong> Recent crash events are grouped and explained in plain English, so you can tell a driver problem apart from a low-memory or overheating problem.</li>
+<li style="margin-bottom:10px;"><strong>GPU compatibility status.</strong> Your graphics card model is matched against the list of hardware that has been confirmed to work with the game.</li>
+<li style="margin-bottom:10px;"><strong>Ray tracing readiness.</strong> Ray tracing puts extra pressure on the driver. The check reports whether your setup is likely to stay stable with ray tracing enabled or should start with it turned off.</li>
+<li style="margin-bottom:10px;"><strong>Stability verdict.</strong> A single clear result at the top of the report — Stable, Caution, or Driver Conflict — so you know immediately what to do.</li>
+</ul>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">⚙️ How It Works</h2>
+
+<p style="margin:0 0 16px;color:#3a4054;">The tool is a read-only inspection utility. It gathers information from your Windows system about your graphics card, your installed NVIDIA driver build, and the crash records your PC has stored for the game. It then compares that information against a compatibility database assembled from developer-tested driver behavior.</p>
+
+<p style="margin:0 0 16px;color:#3a4054;">Nothing is uploaded, and nothing on your PC is changed. The check does not install a driver for you, and it does not alter your game files. Its job is to give you a confident answer to one question: is NVIDIA driver 621.01 the reason Phantom Blade Zero is misbehaving on my computer?</p>
+
+<p style="margin:0 0 18px;color:#3a4054;">Once you have the answer, the fix is usually simple — move to the driver build the report recommends, restart your PC, and launch the game again. If the report says your driver is already fine, you can rule the driver out and look at other causes such as background apps, power settings, or game settings.</p>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">💻 System Requirements</h2>
+
+<ul style="margin:0 0 18px;padding-left:24px;color:#3a4054;">
+<li style="margin-bottom:10px;">Windows 10 or Windows 11, 64-bit.</li>
+<li style="margin-bottom:10px;">An NVIDIA graphics card installed and enabled.</li>
+<li style="margin-bottom:10px;">Roughly 200 MB of free disk space for the download and temporary report files.</li>
+<li style="margin-bottom:10px;">Permission to allow the tool to read system information when it opens.</li>
+<li style="margin-bottom:10px;">A working internet connection to reach the download page.</li>
+</ul>
+
+<p style="margin:0 0 18px;color:#3a4054;">The check runs comfortably alongside the game, though it is best to run it before launching so the crash records are as clean and recent as possible.</p>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">🧯 Fixing NVIDIA Driver 621.01 Instability</h2>
+
+<p style="margin:0 0 16px;color:#3a4054;">If the report shows a driver conflict, the most reliable path is to move to a build that has been tested and confirmed stable with the game. Driver 61742 is the build most commonly recommended for players who hit crashes on 621.01, and it is the reference point used throughout this compatibility check.</p>
+
+<ol style="margin:0 0 18px;padding-left:24px;color:#3a4054;">
+<li style="margin-bottom:12px;">Note the driver version shown as recommended in your report.</li>
+<li style="margin-bottom:12px;">Open your NVIDIA driver software and choose the option to install a specific version rather than the latest one.</li>
+<li style="margin-bottom:12px;">Select the recommended build and allow the installation to complete.</li>
+<li style="margin-bottom:12px;">Restart your PC so the change takes effect properly.</li>
+<li style="margin-bottom:12px;">Run the compatibility check once more to confirm the conflict has cleared.</li>
+<li style="margin-bottom:12px;">Launch Phantom Blade Zero and play through a demanding section — a large combat encounter or a ray tracing heavy area — to verify stability.</li>
+</ol>
+
+<p style="margin:0 0 18px;color:#3a4054;">If problems continue after moving off 621.01, revisit the crash diagnostics portion of the report. Repeated crashes with the same signature point to a persistent driver conflict, while changing signatures usually mean something else is involved, such as power limits or background overlays.</p>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">🎮 Performance and Ray Tracing Tips</h2>
+
+<ul style="margin:0 0 18px;padding-left:24px;color:#3a4054;">
+<li style="margin-bottom:10px;">Start with ray tracing off until you have confirmed the game runs without closing unexpectedly, then turn it on gradually.</li>
+<li style="margin-bottom:10px;">Close overlays and background recording tools before a long session — they add driver load and can mask a stable setup as an unstable one.</li>
+<li style="margin-bottom:10px;">Set your Windows power plan to a high performance mode so your graphics card is not throttled mid-fight.</li>
+<li style="margin-bottom:10px;">Reboot after any driver change and before you judge performance; the first launch after a driver swap is rarely representative.</li>
+<li style="margin-bottom:10px;">Re-run the compatibility check after a Windows update, since updates can quietly replace parts of your graphics stack.</li>
+</ul>
+
+<h2 style="font-size:1.45rem;font-weight:700;color:#1b1233;margin:38px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e4f0;">❓ Frequently Asked Questions</h2>
+
+<p style="margin:0 0 14px;color:#3a4054;"><strong>Is this tool free?</strong> Yes. It is provided as-is for the community, and no account or payment is involved.</p>
+
+<p style="margin:0 0 14px;color:#3a4054;"><strong>Does it change my driver automatically?</strong> No. It only reads and reports. You decide which driver version to install, guided by the recommendation it gives you.</p>
+
+<p style="margin:0 0 14px;color:#3a4054;"><strong>Is driver 621.01 always bad?</strong> No. Many systems run it without trouble. The check exists to tell you whether your particular PC is one of the affected configurations.</p>
+
+<p style="margin:0 0 14px;color:#3a4054;"><strong>Why does the report mention driver 61742?</strong> Because that build has been tested most consistently with Phantom Blade Zero and is the usual fallback when 621.01 causes crashes.</p>
+
+<p style="margin:0 0 14px;color:#3a4054;"><strong>Do I need to uninstall anything first?</strong> No. The check runs on its own and leaves your existing setup untouched.</p>
+
+<p style="margin:0 0 14px;color:#3a4054;"><strong>What if the report says my setup is stable?</strong> Then your driver is not the cause. Look at background programs, power settings, and in-game graphics options instead.</p>
+
+<p style="margin:0 0 22px;color:#3a4054;"><strong>How often should I run it?</strong> After a driver change, after a Windows update, and any time the game starts misbehaving.</p>
+
+<div style="text-align:center;margin:30px 0 10px;padding:26px 20px;background-color:#ffffff;border-radius:16px;box-shadow:0 6px 22px rgba(27,18,51,0.08);">
+<p style="margin:0 0 16px;color:#3a4054;font-size:1.05rem;">Ready to find out whether NVIDIA driver 621.01 is holding your game back?</p>
+<a href="https://github.com/shaneinscribed141/phantom-blade-zero-nvidia-driver-62101-check/releases" style="display:inline-block;padding:16px 32px;background-color:#16a34a;color:#ffffff;text-decoration:none;font-size:1.05rem;font-weight:700;border-radius:12px;box-shadow:0 10px 22px rgba(22,163,74,0.32);">⬇️ Download Now</a>
+</div>
+
+<p style="margin:26px 0 0;color:#6b7286;font-size:0.9rem;text-align:center;">phantom-blade-zero-nvidia-driver-62101-check — compatibility check and driver stability guidance for Windows PC players of Phantom Blade Zero.</p>
+
+</div>
+</body>
 </html>
